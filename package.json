@@ -1,0 +1,6 @@
+{
+  "scripts":{
+    "build":"echo Building application",
+    "test":"echo Running tests"
+  }
+}
